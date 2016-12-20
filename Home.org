@@ -1,0 +1,8 @@
+Welcome to the esp8266 wiki!
+
+* прошивки
+|название|язык|ссылка|
+|WiFi-IoT BETA|-|<https://wifi-iot.com/?m=main>
+|NodeMCU|LUA|https://github.com/nodemcu|
+|Arduino IDE|Arduino programming language|https://github.com/esp8266/Arduino|
+[test]
