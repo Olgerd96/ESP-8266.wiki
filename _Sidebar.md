@@ -1,0 +1,16 @@
+### Прошивки
+- [[Arduino]]
+- [[NodeMCU firmware]]
+- [[WiFi-IoT]]
+
+### Прошивальщики софт
+- [[Arduino IDE]]
+- [[NodeMCU flasher]]
+
+### USB-UART
+- [[FT232RL]]
+
+### Железяки
+- [[WeMos D1 mini]]
+- [[Witty]]
+- [[NodeMCU]]
