@@ -14,3 +14,7 @@
 - [[WeMos D1 mini]]
 - [[Witty]]
 - [[NodeMCU]]
+
+### Протоколы
+- [[MQTT]]
+- [[MajorDoMo]]
