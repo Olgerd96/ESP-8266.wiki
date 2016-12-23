@@ -12,11 +12,18 @@
 - Остальное описание читать тут: [[https://www.wemos.cc/product/d1-mini.html]]
 - Схема: [[https://www.wemos.cc/sites/default/files/2016-09/mini_new_V2.pdf]]
 
+*** Распиновка
+[[https://esp8266.ru/forum/attachments/d1-mini-esp8266-pinout-jpg.1541/]]
+Но это первая версия
+
+*** Макетирование
+модель для [[http://fritzing.org][fritzing.org]]: https://github.com/mcauser/Fritzing-Part-WeMos-D1-Mini
+
 *** Драйвера
 - Драйвер: [[https://www.wemos.cc/downloads][USB to UART]] на базе CH340G (в том числе для MacOS)
 - Больше информации про CH340G (на русском): [[http://www.5v.ru/ch340g.htm]]
 
 *** P.S.
-Выпускается также WeMos D1 mini pro - c керамической антенной и ESP-8266 распаян прямо на плате
-[[https://www.wemos.cc/sites/default/files/2016-09/1.jpg]]
+- Выпускается также WeMos D1 mini pro - c керамической антенной и ESP-8266 распаян прямо на плате: [[https://www.wemos.cc/sites/default/files/2016-09/1.jpg]]
 [[https://www.wemos.cc/product/d1-mini-pro.html]]
+- Можно проверить чип на оригинальность: 
