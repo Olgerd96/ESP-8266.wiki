@@ -17,7 +17,7 @@
 Но это первая версия
 
 *** Макетирование
-модель для [[http://fritzing.org][fritzing.org]]: https://github.com/mcauser/Fritzing-Part-WeMos-D1-Mini
+модель для [[http://fritzing.org][fritzing.org]]: [[https://github.com/mcauser/Fritzing-Part-WeMos-D1-Mini]]
 
 *** Драйвера
 - Драйвер: [[https://www.wemos.cc/downloads][USB to UART]] на базе CH340G (в том числе для MacOS)
