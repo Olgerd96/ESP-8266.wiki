@@ -1,0 +1,22 @@
+* WeMos D1 mini
+*** Описание
+[[https://www.wemos.cc/sites/default/files/2016-09/1_1.jpg]]
+Микроконтроллер на базе чипа ESP-8266EX.
+- Форм фактор: плата ESP-8266 припаянная к плате 34,1мм х 25,6мм
+- Особенности: MicroUSB + кнопка Reset + Shield'ы
+
+*** Модули расширения
+[[https://www.wemos.cc/D1-mini-Shields]]
+
+*** Инструкции
+- Совместимо: [[https://www.wemos.cc/tutorial/get-started-arduino.html][Arduino]] и [[https://www.wemos.cc/tutorial/get-started-nodemcu.html][nodemcu]]
+- Остальное описание читать тут: [[https://www.wemos.cc/product/d1-mini.html]]
+- Схема: [[https://www.wemos.cc/sites/default/files/2016-09/mini_new_V2.pdf]]
+
+*** Драйвера
+Драйвер: [[https://www.wemos.cc/downloads][USB to UART]]
+
+*** P.S.
+Выпускается также WeMos D1 mini pro - c керамической антенной и ESP-8266 распаян прямо на плате
+[[https://www.wemos.cc/sites/default/files/2016-09/1.jpg]]
+[[https://www.wemos.cc/product/d1-mini-pro.html]]
