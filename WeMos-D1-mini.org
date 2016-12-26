@@ -13,7 +13,8 @@
 - Схема: [[https://www.wemos.cc/sites/default/files/2016-09/mini_new_V2.pdf]]
 
 *** Распиновка
-[[https://esp8266.ru/forum/attachments/d1-mini-esp8266-pinout-jpg.1541/]]
+[[https://espruino.microco.sm/api/v1/files/6fe3675ec8d8b7807af68b016223869db3d2b4f3.jpg]]
+если картинка не грузится - ссылка на [[https://esp8266.ru/forum/attachments/d1-mini-esp8266-pinout-jpg.1541/][esp8266.ru]]
 Но это первая версия
 
 *** Макетирование
