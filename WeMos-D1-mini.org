@@ -27,4 +27,4 @@
 *** P.S.
 - Выпускается также WeMos D1 mini pro - c керамической антенной и ESP-8266 распаян прямо на плате: [[https://www.wemos.cc/sites/default/files/2016-09/1.jpg]]
 [[https://www.wemos.cc/product/d1-mini-pro.html]]
-- Можно проверить чип на оригинальность: 
+- Можно проверить чип на оригинальность: [[https://github.com/wemos/D1_mini_Examples/blob/master/examples/02.Special/GetChipID/GetChipID.ino][GetChipID.ino]] 
