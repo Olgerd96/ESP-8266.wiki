@@ -22,6 +22,7 @@
 *** Драйвера
 - Драйвер: [[https://www.wemos.cc/downloads][USB to UART]] на базе CH340G (в том числе для MacOS)
 - Больше информации про CH340G (на русском): [[http://www.5v.ru/ch340g.htm]]
+- Слышал что после установки драйверов CH340 под Windows слетают драйвера на CP2103
 
 *** P.S.
 - Выпускается также WeMos D1 mini pro - c керамической антенной и ESP-8266 распаян прямо на плате: [[https://www.wemos.cc/sites/default/files/2016-09/1.jpg]]
