@@ -1,0 +1,25 @@
+* Инструкция
+- [[http://randomnerdtutorials.com/reprogram-sonoff-smart-switch-with-web-server/][Перепрошивка видео + исходники]] Arduino IDE
+* Mодельный ряд
+[[https://www.itead.cc/smart-home.html]]
+| Модель	| Price 		| ID		| Описание	| Wiki | 
+| Sonoff 	| $6.00 > $4.85 	| IM151116002 	| [[https://www.itead.cc/sonoff-wifi-wireless-switch.html][Wireless control switch]] 	| [[https://www.itead.cc/wiki/Sonoff][Wiki]] |
+|Sonoff RF 	| $9.50 > $7.20 	| IM151116003 	| [[https://www.itead.cc/smart-home/sonoff-rf.html][433 RF remote]] 	|  |
+| Sonoff SV (Safe Voltage module) 	| $6.00 > $4.85 	| IM160220004 	| [[https://www.itead.cc/smart-home/sonoff-sv.html][Low voltage Input]] 	|  	|
+| Sonoff TH 10 	| $7.50 		| IM160712005 	| [[https://www.itead.cc/smart-home/sonoff-th.html][Monitor + switch]] 	|  	|
+| Sonoff TH 16 	| $8.60 		|  	| [[https://www.itead.cc/smart-home/sonoff-th.html][Monitor + switch]] 	|  	|
+| Sensor-AM2301	| $4.60 > $4.30 	|  	| [[https://www.itead.cc/smart-home/sonoff-th.html][Hum.]] 	|  	|
+| Sensor-DS18B20 	| $4.50 > $3.50 	|  	| [[https://www.itead.cc/smart-home/sonoff-th.html][Temp]] 	|  	|
+| Sonoff Dual 	| $9.50 > $8.60 	| IM160811001 	| [[https://www.itead.cc/sonoff-wifi-wireless-switch.html][Remote control 2 devices]] 	|  	|
+| Sonoff Pow 	| $12 > $10.50 	| IM160810001 	| [[https://www.itead.cc/sonoff-pow.html][Report power & power usage]] [[http://ewelink.coolkit.cc/?p=188][eWelink]] 	|  	| 
+| Sonoff 4CH 	| $14.50 	 	| IM160913003 	| [[https://www.itead.cc/sonoff-4ch.html][DIN 4-channel WiFi Wireless Switch]] 	|  	|
+| Sonoff LED 	| $20.50 		| IM160531004 	| [[https://www.itead.cc/sonoff-led.html][WiFi Control Dimming LED]] 	|  	|
+| Sonoff Touch 	| $15.00 		| IM160928099 	| [[https://www.itead.cc/sonoff-touch.html][WiFi wall touch switch]] 	|  	|
+| Slampher E27 	| $12.5 > $8.5 	| IM151116005 	| [[https://www.itead.cc/slampher.html][Wireless control light holder]] 	|  	| 
+| S20 Small Socket 	| $12.86 	| IM161115001 	| [[https://www.itead.cc/smart-home/smart-socket.html][Smart socket]] 	|  	|
+| iFan 		| $50 > $30 	| IM160816099 	| [[https://www.itead.cc/ifan.html][Smart fan]] 	|  	| 
+| Motor/Pump Control Switch 	| $7.90 > $7.00 	| IM160601001 	| [[https://www.itead.cc/smart-home/motor-reversing-wifi-wireless-switch.html][clockwise/anticlockwise running]] 	|  	|
+| 1ch Inching/self-locking Switch 5V 	| $6.50 > $5.38 	| IM160722001 	| [[https://www.itead.cc/smart-home/inching-self-locking-wifi-wireless-switch.html][Access control]] 	|  	|
+| 1ch Inching/self-locking Switch 5V/12V 	| $7.00 > $6.42 	|  	| [[https://www.itead.cc/smart-home/inching-self-locking-wifi-wireless-switch.html][Access control]] 	|  	|
+| Sonoff SC 	| $24.5 > $19.9 	| IM161129002 	| [[https://www.itead.cc/sonoff-sc.html][Monitor indoor environment]] 	|  |
+
