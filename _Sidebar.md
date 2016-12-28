@@ -14,6 +14,7 @@
 - [[WeMos D1 mini]]
 - [[Witty]]
 - [[NodeMCU]]
+- [[ITead Sonoff]]
 
 ### Протоколы
 - [[MQTT]]
