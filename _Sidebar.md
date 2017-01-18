@@ -9,6 +9,7 @@
 
 ### USB-UART
 - [[FT232RL]]
+- [[CH340G]]
 
 ### Железяки
 - [[WeMos D1 mini]]
