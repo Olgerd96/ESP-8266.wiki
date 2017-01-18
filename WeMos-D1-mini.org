@@ -21,11 +21,10 @@
 модель для [[http://fritzing.org][fritzing.org]]: [[https://github.com/mcauser/Fritzing-Part-WeMos-D1-Mini]]
 
 *** Драйвера
-- Драйвер: [[https://www.wemos.cc/downloads][USB to UART]] на базе CH340G (в том числе для MacOS)
-- Больше информации про CH340G (на русском): [[http://www.5v.ru/ch340g.htm]]
-- Слышал что после установки драйверов CH340 под Windows слетают драйвера на CP2103
+- На сайте wemos.cc : [[https://www.wemos.cc/downloads][USB to UART]] на базе CH340G (в том числе для MacOS, но не для Sierra 10.12)
+- Работающие драйвера и больше информации на отдельной странице: [[CH340G]]
 
 *** P.S.
-- Выпускается также WeMos D1 mini pro - c керамической антенной и ESP-8266 распаян прямо на плате: [[https://www.wemos.cc/sites/default/files/2016-09/1.jpg]]
+- Выпускается также WeMos D1 mini pro - c керамической антенной и ESP-8266 распаян прямо на плате и USB to UART [[CP2104]]: [[https://www.wemos.cc/sites/default/files/2016-09/1.jpg]]
 [[https://www.wemos.cc/product/d1-mini-pro.html]]
 - Можно проверить чип на оригинальность: [[https://github.com/wemos/D1_mini_Examples/blob/master/examples/02.Special/GetChipID/GetChipID.ino][GetChipID.ino]] 
