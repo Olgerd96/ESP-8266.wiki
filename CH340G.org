@@ -7,3 +7,5 @@
 - На сайте [[https://www.wemos.cc/downloads][wemos.cc]] (производитель микроконтроллеров [[WeMos D1 mini][D1 mini]]) есть драйвера для CH340G (в том числе для MacOS, но не работает на macOS Sierra 10.12)
 - Больше информации про CH340G (на русском): [[http://www.5v.ru/ch340g.htm]]
 - Исправленные драйвера для macOS Sierra (10.12): [[https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver][github.com/adrianmihalko/]] (новый [[https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver/blob/master/CH34x_Install_V1.3.pkg][CH34x_Install_V1.3.pkg]] качать из [[https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver][репозитория]] и там же описано [[https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver#installation][как удалять]] неработающий)
+- [[http://www.catalog.update.microsoft.com/ScopedViewRedirect.aspx?updateid=032a878e-8ca0-40d2-b7b1-936640b0eecb][2011 Driver version 3.3.2011.11 for Windows 7]] ( usb\vid_1a86&pid_5523 )
+- [[http://www.arduined.eu/ch340-windows-8-driver-download/][2014 Driver version 3.4.2014.8 for Windows 8+]] (CH340, CH340G & CH341)
