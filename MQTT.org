@@ -1,0 +1,8 @@
+** Описание
+
+статья еще не написана - просто сохранил полезную ссылку
+
+** MQTT broker
+
+**** raspberry pi
+[[https://mosquitto.org/2013/01/mosquitto-debian-repository/][https://mosquitto.org/]]
