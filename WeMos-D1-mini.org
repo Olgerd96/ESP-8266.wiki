@@ -1,35 +1,35 @@
-*** Описание
+** Описание
 [[https://www.wemos.cc/sites/default/files/2016-09/1_1.jpg]]
 Микроконтроллер на базе чипа ESP-8266EX.
 - Форм фактор: плата ESP-8266 припаянная к плате 34,1мм х 25,6мм
 - Особенности: MicroUSB + кнопка Reset + Shield'ы
 
-*** Модули расширения
+** Модули расширения
 [[https://www.wemos.cc/D1-mini-Shields]]
 
-*** Инструкции
+** Инструкции
 - Совместимо: [[https://www.wemos.cc/tutorial/get-started-arduino.html][Arduino]] и [[https://www.wemos.cc/tutorial/get-started-nodemcu.html][nodemcu]]
 - Остальное описание читать тут: [[https://www.wemos.cc/product/d1-mini.html]]
 - Схема: [[https://www.wemos.cc/sites/default/files/2016-09/mini_new_V2.pdf]]
 
-*** Распиновка
+** Распиновка
 [[https://espruino.microco.sm/api/v1/files/6fe3675ec8d8b7807af68b016223869db3d2b4f3.jpg]]
 если картинка не грузится - ссылка на [[https://esp8266.ru/forum/attachments/d1-mini-esp8266-pinout-jpg.1541/][esp8266.ru]]
 Но это первая версия
 
-*** Макетирование
+** Макетирование
 модель для [[http://fritzing.org][fritzing.org]]: [[https://github.com/mcauser/Fritzing-Part-WeMos-D1-Mini]]
 
-*** Драйвера
+** Драйвера
 - На сайте wemos.cc : [[https://www.wemos.cc/downloads][USB to UART]] на базе CH340G (в том числе для MacOS, но не для Sierra 10.12)
 - Работающие драйвера и больше информации на отдельной странице: [[CH340G]]
 
-*** Купить
-* original
+** Купить
+**** original
 
-* китайская копия
+**** китайская копия
 
-*** P.S.
+** P.S.
 - Выпускается также WeMos D1 mini pro - c керамической антенной и ESP-8266 распаян прямо на плате и USB to UART [[CP2104]]: [[https://www.wemos.cc/sites/default/files/2016-09/1.jpg]]
 [[https://www.wemos.cc/product/d1-mini-pro.html]]
 - Можно проверить чип на оригинальность: [[https://github.com/wemos/D1_mini_Examples/blob/master/examples/02.Special/GetChipID/GetChipID.ino][GetChipID.ino]] 
