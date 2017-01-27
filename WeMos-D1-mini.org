@@ -24,6 +24,11 @@
 - На сайте wemos.cc : [[https://www.wemos.cc/downloads][USB to UART]] на базе CH340G (в том числе для MacOS, но не для Sierra 10.12)
 - Работающие драйвера и больше информации на отдельной странице: [[CH340G]]
 
+*** Купить
+* original
+
+* китайская копия
+
 *** P.S.
 - Выпускается также WeMos D1 mini pro - c керамической антенной и ESP-8266 распаян прямо на плате и USB to UART [[CP2104]]: [[https://www.wemos.cc/sites/default/files/2016-09/1.jpg]]
 [[https://www.wemos.cc/product/d1-mini-pro.html]]
