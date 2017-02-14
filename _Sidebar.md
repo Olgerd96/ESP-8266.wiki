@@ -2,6 +2,7 @@
 - [[Arduino]]
 - [[NodeMCU firmware]]
 - [[WiFi-IoT]]
+- [[ESPeasy]]
 
 ### Прошивальщики софт
 - [[Arduino IDE]]
@@ -20,3 +21,4 @@
 ### Протоколы
 - [[MQTT]]
 - [[MajorDoMo]]
+- [[node-red]] https://nodered.org/
