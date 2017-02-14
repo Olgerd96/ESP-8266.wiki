@@ -20,5 +20,7 @@
 
 ### Протоколы
 - [[MQTT]]
-- [[MajorDoMo]]
-- [[node-red]] https://nodered.org/
+
+### Умный дом
+- [[MajorDoMo]] ( http://majordomo.smartliving.ru/ )
+- [[node-red]] ( https://nodered.org/ )
