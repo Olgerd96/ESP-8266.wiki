@@ -1,0 +1,6 @@
+****** Шилд
+- [[http://dmxshield.blogspot.com][dmxshield.blogspot.com]]
+- [[http://image.dfrobot.com/image/data/DFR0260/DMX%20Shield%20User%20manual.pdf][DMX Shield User manual.pdf]] 
+
+****** Библиотека
+- [[http://www.windworksdesign.com/blog/dmx-for-arduino/][Статью не читал, но есть ссылка на библиотеку]]
