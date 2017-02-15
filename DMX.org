@@ -4,3 +4,4 @@
 
 ****** Библиотека
 - [[http://www.windworksdesign.com/blog/dmx-for-arduino/][Статью не читал, но есть ссылка на библиотеку]]
+- [[http://www.maxpierson.me/2009/03/20/receive-dmx-512-with-an-arduino/][Статья с макеткой и примерами]]
