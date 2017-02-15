@@ -1,16 +1,9 @@
-****** Прошивки
-- [[Arduino]]
-- [[NodeMCU firmware]]
-- [[WiFi-IoT]]
-- [[ESPeasy]]
+****** Умный дом
+- [[MajorDoMo]] ([[http://majordomo.smartliving.ru/][smartliving.ru]])
+- [[node-red]] ([[https://nodered.org/][nodered.org]])
 
-****** Прошивальщики софт
-- [[Arduino IDE]]
-- [[NodeMCU flasher]]
-
-****** USB-UART
-- [[FT232RL]]
-- [[CH340G]]
+****** Протоколы
+- [[MQTT]]
 
 ****** Железяки
 - [[WeMos D1 mini]]
@@ -18,9 +11,16 @@
 - [[NodeMCU]]
 - [[ITead Sonoff]]
 
-****** Протоколы
-- [[MQTT]]
+****** USB-UART
+- [[FT232RL]]
+- [[CH340G]]
 
-****** Умный дом
-- [[MajorDoMo]] ([[http://majordomo.smartliving.ru/][smartliving.ru]])
-- [[node-red]] ([[https://nodered.org/][nodered.org]])
+****** Прошивки
+- [[Arduino]]
+- [[NodeMCU firmware]]
+- [[WiFi-IoT]]
+- [[ESPeasy]]
+
+****** Софт для программирования
+- [[Arduino IDE]]
+- [[NodeMCU flasher]]
