@@ -1,0 +1,2 @@
+****** Видео
+- [[https://www.youtube.com/watch?v=fN_QKOWvG1s][https://www.youtube.com]] How to flash Sonoff to ESP Easy firmware
