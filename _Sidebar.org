@@ -1,6 +1,8 @@
 ****** Умный дом
 - [[MajorDoMo]] ([[http://majordomo.smartliving.ru/][smartliving.ru]])
 - [[node-red]] ([[https://nodered.org/][nodered.org]])
+- [[Home Assistant]] ([[https://home-assistant.io/][home-assistant.io]])
+- [[openHUB]] ([[http://www.openhab.org/][openhab.org]]) https://habrahabr.ru/post/232969/ 
 
 ****** Протоколы
 - [[MQTT]]
