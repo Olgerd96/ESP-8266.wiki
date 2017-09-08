@@ -23,3 +23,5 @@
 | 1ch Inching/self-locking Switch 5V/12V 	| $7.00 > $6.42 	|  	| [[https://www.itead.cc/smart-home/inching-self-locking-wifi-wireless-switch.html][Access control]] 	|  	|
 | Sonoff SC 	| $24.5 > $19.9 	| IM161129002 	| [[https://www.itead.cc/sonoff-sc.html][Monitor indoor environment]] 	|  |
 
+* Прошивки
+[[Sonoff-Tasmota]] [[https://github.com/arendst/Sonoff-Tasmota][github.com]]
