@@ -24,6 +24,7 @@
 - [[NodeMCU firmware]]
 - [[WiFi-IoT]]
 - [[ESPeasy]]
+- [[Sonoff-Tasmota]]
 
 ****** Софт для программирования
 - [[Arduino IDE]]
