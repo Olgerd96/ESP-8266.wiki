@@ -3,3 +3,4 @@
 
 ****** Заметки
 - [[http://www.instructables.com/answers/How-do-I-connect-an-RGB-LED-Strip-to-an-Arduino-DM/][RGB LED Strip to an Arduino DMX]]
+- [[http://fastled.io][Библиотека Fastled для Arduino]] с поддержкой [[WS2812]]
